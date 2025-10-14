@@ -1,16 +1,13 @@
-## Hi there 👋
+ # 👩‍💻 Luiza Andreza Alves
+ 
+**` Estudante do Curso Técnico em Informática para Internet e do curso Superior Análise e Desenvolvimento de Sistemas. `**
 
-<!--
-**Luizaalves1/Luizaalves1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Luiza Andreza, natural de Tauá - Ceará.
+Atualmente sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e curso o 2º semestre de Informática para Internet.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho conhecimentos e já tive contato com:
+- PostgreSQL e MySQL
+- Python
+- Java (POO)
+- JavaScript
+Gosto de aprender novas tecnologias e desenvolver projetos que me ajudem a evoluir na área de programação e desenvolvimento web.
