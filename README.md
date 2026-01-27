@@ -3,7 +3,7 @@
 **` Estudante do Curso Técnico em Informática para Internet e do curso Superior Análise e Desenvolvimento de Sistemas. `**
 
 Sou Luiza Andreza, natural de Tauá - Ceará.
-Atualmente sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e curso o 2º semestre de Informática para Internet.
+Atualmente sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e curso o último semestre de Informática para Internet.
 
 Tenho conhecimentos e já tive contato com:
 - PostgreSQL e MySQL
